@@ -1,0 +1,65 @@
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+env/
+*.egg-info/
+*.egg
+
+# Data and models
+data/
+checkpoint/
+models/
+work_dir/
+swanlog/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Media files (large)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.flac
+*.jpg
+*.jpeg
+*.png
+
+# Config and secrets
+local_config.py
+.env
+*.env
+*.env.local
+*.env.production
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+.directory
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Distribution
+dist/
+build/
+*.tar.gz
+*.whl
+
+# Misc
+*.tmp
+*.temp
